@@ -28,8 +28,8 @@ Una aplicación web moderna e interactiva diseñada para transformar contenido e
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/Bastianindex/Limpiador-de-texto.git
-   cd Limpiador-de-texto
+   git clone https://github.com/Bastianindex/Limpiador-de-Texto.git
+   cd Limpiador-de-Texto
    ```
 
 2. **Instalar dependencias:**
